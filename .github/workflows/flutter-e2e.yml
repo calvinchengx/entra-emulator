@@ -38,7 +38,7 @@ jobs:
             PUBLIC_ORIGIN=http://10.0.2.2:8443 \
             nohup /tmp/entra-emulator > server.log 2>&1 &
           for i in $(seq 1 50); do curl -s http://localhost:8443/health && break; sleep 0.2; done
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           channel: stable
           flutter-version: 3.44.0
@@ -97,7 +97,7 @@ jobs:
           TLS_ENABLED=false PORT=8443 ORIGIN_MODE=compat REQUEST_LOG=true \
             nohup /tmp/entra-emulator > server.log 2>&1 &
           for i in $(seq 1 50); do curl -s http://localhost:8443/health && break; sleep 0.2; done
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           channel: stable
           flutter-version: 3.44.0
